@@ -1,0 +1,149 @@
+/* ---------- Modern Dark Theme: Rock Paper Scissors ---------- */
+
+:root{
+  --bg-0: #070a12;
+  --bg-1: #0b1222;
+  --card: rgba(255,255,255,.06);
+  --card-2: rgba(255,255,255,.09);
+  --border: rgba(255,255,255,.10);
+  --text: rgba(255,255,255,.92);
+  --muted: rgba(255,255,255,.65);
+  --accent: #7c5cff;   /* neon mor */
+  --accent-2: #27f0ff; /* neon cyan */
+  --danger: #ff4d6d;
+  --ok: #35f29d;
+  --shadow: 0 18px 50px rgba(0,0,0,.55);
+}
+
+*{ box-sizing: border-box; }
+
+html, body{
+  height: 100%;
+}
+
+body{
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  color: var(--text);
+  background:
+    radial-gradient(900px 600px at 20% 15%, rgba(124,92,255,.22), transparent 60%),
+    radial-gradient(900px 600px at 80% 30%, rgba(39,240,255,.14), transparent 55%),
+    radial-gradient(900px 600px at 55% 90%, rgba(255,77,109,.10), transparent 55%),
+    linear-gradient(180deg, var(--bg-0), var(--bg-1));
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+
+/* Ana “sayfa kartı” görünümü (ek wrapper yok, body üstünden simüle ediyoruz) */
+body > h1,
+body > p{
+  width: min(720px, 100%);
+}
+
+h1{
+  margin: 0 0 18px;
+  text-align: center;
+  letter-spacing: .6px;
+  font-weight: 800;
+  font-size: clamp(28px, 4vw, 44px);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 26px rgba(124,92,255,.20);
+}
+
+/* HTML’de bir <p> içinde butonlar var; onu “panel” gibi gösterelim */
+body > p{
+  margin: 0;
+  padding: 22px;
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--card), rgba(255,255,255,.03));
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+}
+
+/* Oyun butonları */
+.game{
+  appearance: none;
+  border: 1px solid rgba(255,255,255,.14);
+  background:
+    radial-gradient(160px 100px at 30% 20%, rgba(124,92,255,.25), transparent 60%),
+    linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.04));
+  color: var(--text);
+  width: 86px;
+  height: 86px;
+  border-radius: 22px;
+  font-size: 36px;
+  cursor: pointer;
+  margin: 8px;
+  box-shadow: 0 10px 26px rgba(0,0,0,.40);
+  transition: transform .12s ease, border-color .12s ease, box-shadow .12s ease, filter .12s ease;
+  user-select: none;
+}
+
+.game:hover{
+  transform: translateY(-2px) scale(1.02);
+  border-color: rgba(39,240,255,.35);
+  box-shadow: 0 14px 32px rgba(0,0,0,.55);
+  filter: brightness(1.06);
+}
+
+.game:active{
+  transform: translateY(0px) scale(.98);
+  filter: brightness(.98);
+}
+
+/* Skor / sonuç alanı */
+.text-score{
+  margin: 18px 8px 14px;
+  padding: 14px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: linear-gradient(180deg, rgba(0,0,0,.28), rgba(255,255,255,.04));
+  color: var(--text);
+  line-height: 1.5;
+  white-space: normal; /* innerHTML ile <br> kullanıyorsun */
+}
+
+/* Reset butonu */
+button:not(.game){
+  appearance: none;
+  border: 1px solid rgba(255,255,255,.14);
+  background: linear-gradient(90deg, rgba(124,92,255,.25), rgba(39,240,255,.18));
+  color: var(--text);
+  font-weight: 700;
+  padding: 12px 16px;
+  border-radius: 14px;
+  cursor: pointer;
+  margin: 6px 8px 0;
+  box-shadow: 0 10px 22px rgba(0,0,0,.35);
+  transition: transform .12s ease, filter .12s ease, border-color .12s ease;
+}
+
+button:not(.game):hover{
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  border-color: rgba(124,92,255,.38);
+}
+
+button:not(.game):active{
+  transform: translateY(0px) scale(.99);
+}
+
+/* Mobil düzen */
+@media (max-width: 420px){
+  .game{
+    width: 74px;
+    height: 74px;
+    border-radius: 18px;
+    font-size: 32px;
+    margin: 6px;
+  }
+  body > p{
+    padding: 16px;
+    border-radius: 18px;
+  }
+}

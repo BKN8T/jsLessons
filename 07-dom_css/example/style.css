@@ -1,0 +1,32 @@
+body{
+  background-color: black;
+}
+
+button {
+  margin: 8px;
+  width: 60px;
+  height: 60px;
+  padding: 10px;
+  font-size: 20px;
+  box-sizing: border-box; /* önemli */
+  border-radius: 60px;
+  color: white;
+  background-color:dimgray;
+  border:none;
+}
+
+.orange{
+  background-color: orange;
+}
+
+p{
+  color: white;
+  margin: 40px;
+  font-size: 30px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.clear{
+  width: 120px;
+  height: 60px;
+}

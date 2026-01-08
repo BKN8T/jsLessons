@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Objects</title>
+
+  </head>
+
+
+
+  <body>
+    
+    <script>
+     const score = {
+        wins:0,
+        losses:0,
+        ties:0
+      }
+      console.log(score)
+      let score_str = JSON.stringify(score)
+      console.log(score_str)
+      /* 
+      Bu işlem Js objesini JSON Objesine çevirir ancak içinde bir fonksiyon vars bu aktrılmaz 
+      Objeyi artık veri olarak tutarız
+      */
+
+      score_Obj = JSON.parse(score_str)
+      console.log(score_Obj)
+    </script>
+  </body>
+</html>

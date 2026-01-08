@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css">
+    <title>DOM-Css</title>
+  </head>
+  <body>
+ 
+    <p>YouTube Subscribe Button </p>
+    <button class="js-subButton"  onclick="subButton()">Subscribe</button>
+
+    <p>Amazon Shipping Calculator</p>
+    <p>Orders under 40$= +10$</p>
+    <p>Orders over 40$ = FREE Shipping</p>
+
+    <input  placeholder="Cost of order" class="js-costinput cost-input" onkeydown="if(event.key==='Enter'){
+      calcInput()
+    }" >
+    
+    <button class="js-calc-button cost-button" onclick="calcInput()">Calculate</button>
+    <p class="calcSum"></p>
+    
+    <p>Rock Paper Scissors</p>
+
+    <a href="game.html">Click Here</a>
+
+ 
+
+
+    <script src="app.js">
+      
+    </script>
+
+  </body>
+</html>

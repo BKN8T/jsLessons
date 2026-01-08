@@ -1,0 +1,56 @@
+
+
+
+.js-add-first{
+  background-color: rgb(58, 204, 0);
+  color: white;
+  border:none;
+  border-radius: 10px;
+  padding-left: 30px;
+  padding-right:30px ;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  margin: 5px;
+
+}
+
+.js-add-first:hover{
+  background-color: rgb(215, 255, 134);
+  color: black;
+}
+
+
+.css-del{
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  border-radius: 10px;
+  padding-left: 30px;
+  padding-right:30px ;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  margin: 5px;
+
+}
+
+.css-div-grid{
+  display: grid;
+  grid-template-columns: 1.8fr 1.2fr 0.9fr;
+  margin: 5px;
+  align-items: center;
+  column-gap: 10px;
+  row-gap: 6px;
+  width: 520px;
+}
+
+input{
+  margin: 3px;
+  width: 100%;
+}
+
+.todo-row > div:nth-child(1),
+.todo-row > div:nth-child(2),
+.todo-row > button {
+  width: 100%;
+}

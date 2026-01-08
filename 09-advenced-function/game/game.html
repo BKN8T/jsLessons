@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rock &amp; Paper &amp; Scissors</title>
+    <link rel="stylesheet" href="game.css">
+  </head>
+
+
+  <body>
+
+    <h1>Rock&Paper&Scissors</h1>
+    
+
+
+    <p>
+      <button class="game" onclick="game('Rock')">
+        ✊
+      </button>
+      
+
+      <button  class="game" onclick="game('Paper')">
+        ✋
+      </button>
+
+      <button class="game" onclick="game('Scissors')">
+        ✌️
+      </button>
+      <br><br><br>
+      <p class="text-score">Wins: 0 Losses: 0 Ties: 0</p>
+      
+      <button onclick="resetScore()">
+        Reset Score
+      </button> 
+      <button class="js-autoplay" onclick="autoplay()">Auto Play</button>
+
+    </p>
+
+
+
+
+
+    <script src="app.js"></script>
+  </body>
+</html>

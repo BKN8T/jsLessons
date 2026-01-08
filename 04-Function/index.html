@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Function
+    </title>
+  </head>
+
+
+
+
+  <body>
+    <p>
+      <button onclick="whoWin('Rock')">
+        Rock
+      </button>
+
+      <button onclick="whoWin('Paper')">
+        Paper
+      </button>
+
+      <button onclick="whoWin('Scissors')">
+        Scissors
+      </button>
+    </p>
+    <button onclick="xss()">Berk</button>
+
+
+
+
+    <script>
+      function xss(){
+        let xss_1 = prompt("xss")
+        document.body.innerHTML=(`${xss_1}`)
+      }
+      let move = " "
+      function pickComputerMove(){
+           
+      
+        while(true){  
+          const random = Math.round(Math.random()*30);
+          if(random>0&&random<=10){
+              move = "Rock";
+              break;
+            }else if(random>10&&random<=20){
+              move = "Paper";
+              break;
+            }else if (random>20&&random<=30){
+              move = "Scissors";
+              break;
+            }
+          }
+          
+        
+      }
+      function whoWin(playerMove){
+        if(playerMove==move)
+        {console.log(`Computer move was:${move}\nYour choise was:${playerMove}`)}
+        
+        else if (move=="paper" && playerMove=="Rock"
+        ){console.log(`Computer move was:${move}\nYour choise was:${playerMove}`)}
+       
+        else if(move=="Rock" && playerMove=="Scissors")
+        {console.log(`Computer move was:${move}\nYour choise was:${playerMove}`)}
+        
+        else if(move=="Scissors"&& playerMove=="Paper")
+        {console.log(`Computer move was:${move}\nYour choise was:${playerMove}`)}
+       
+        else{console.log(`Computer move was:${move}\nYour choise was:${playerMove}`)}
+      }
+
+
+      let playerMove = null
+      pickComputerMove()
+
+      console.log(move)
+    </script>
+  </body>
+  </html>
